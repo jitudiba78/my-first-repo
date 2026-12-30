@@ -1,0 +1,18 @@
+LIBRARY MANAGEMENT SYSTEM - REQUIREMENTS
+
+Actors:
+- Member
+- Librarian
+
+FUNCTIONAL REQUIREMENTS:
+
+FR1: Members can search the book catalog.
+FR2: Members can borrow books.
+FR3: Members can return books.
+FR4: Librarians can add new books.
+
+NON-FUNCTIONAL REQUIREMENTS:
+
+NFR1: The system should be easy to use.
+NFR2: Searching should return results quickly.
+NFR3: Only authorized librarians can add books.

@@ -1,0 +1,19 @@
+SDLC PHASES
+
+1. Requirements:
+Collect and document what the system must do.
+
+2. Design:
+Create the system architecture and UML diagrams.
+
+3. Implementation:
+Write the program code.
+
+4. Testing:
+Check whether the system works correctly.
+
+5. Deployment:
+Release the software for users.
+
+6. Maintenance:
+Fix bugs and improve the software.

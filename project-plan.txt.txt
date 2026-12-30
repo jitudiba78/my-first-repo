@@ -1,0 +1,25 @@
+PROJECT PLAN - LIBRARY MANAGEMENT SYSTEM
+
+1. Requirements Phase
+Activity: Identify users and system requirements.
+Deliverable: Requirements document.
+
+2. Design Phase
+Activity: Design the system using UML diagrams.
+Deliverable: Use Case, Class, and Activity Diagrams.
+
+3. Implementation Phase
+Activity: Develop the system by writing program code.
+Deliverable: Working software.
+
+4. Testing Phase
+Activity: Test borrowing, returning, searching, and adding books.
+Deliverable: Test report.
+
+5. Deployment Phase
+Activity: Release the system for library staff.
+Deliverable: Deployed system.
+
+6. Maintenance Phase
+Activity: Fix errors and improve the system.
+Deliverable: Updated software.
